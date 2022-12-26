@@ -111,14 +111,117 @@ Por defecto, aparecerá seleccionada la pestaña de Rutas, pero haciendo click s
 ![image](https://user-images.githubusercontent.com/72313586/209539022-b83d1c78-5ac8-446d-88ce-613ea5d420f6.png)
 
 
-En la parte izquierda nos encontramos el  
+* Listado de rutas disponibles:
+
+Nos lo encontramos en la parte izquierda. Si seleccionamos una ruta nos aparecerán sus detalles en la parte derecha. 
+
+![image](https://user-images.githubusercontent.com/72313586/209564272-5dd37820-4be5-4f86-a37d-713e49dae860.png)
+
+Para deseleccionar la ruta basta con hacer click en cualquier lugar del listado que no tenga ninguna ruta. Por ejemplo: 
+
+![image](https://user-images.githubusercontent.com/72313586/209564421-a36d0ab8-a819-4df1-817b-601d19a365e3.png)
+
+* Datos de las rutas
+
+Nos muestran todos los datos de una ruta seleccionada:
+ 
+![image](https://user-images.githubusercontent.com/72313586/209564689-d76ccab1-93bd-4445-b0ae-cbb06246f5e2.png)
+
+* * En la parte derecha de los datos, justo debajo de la imagen, nos encontramos un comboBox que nos permitirá seleccionar si queremos ver los usuarios que ya han realizado la ruta o los que están apuntados para realizarla pero aún no la han realizado. 
+
+![image](https://user-images.githubusercontent.com/72313586/209564811-b8048abc-5545-4cd6-98f3-49e6853d5bd6.png)
+
+
+* Botón añadir
+
+![image](https://user-images.githubusercontent.com/72313586/209564502-e863c9bd-54d1-4d04-a5a8-a83f2f081d10.png)
+
+Sólo estará disponible cuando no tengamos ninguna ruta seleccionada. Al hacer click sobre este se nos permitirá introducir todos los datos requeridos para las rutas. 
+ 
+* Botón editar 
+
+![image](https://user-images.githubusercontent.com/72313586/209565104-a733d249-cfbc-43c5-9b2d-d325eb5b5b72.png)
+
+* Sólo estará disponible cuando tengamos una ruta seleccionada. * 
+Si hacemos click sobre este nos permitirá editar los datos de la ruta seleccionada. 
+
+* Botón eliminar 
+
+![image](https://user-images.githubusercontent.com/72313586/209565218-d5d0aa1e-aba9-4598-b403-8683cf79f1ae.png)
+
+* Sólo estará disponible cuando tengamos una ruta seleccionada. * 
+Si hacemos click sobre este nos permitirá eliminar la ruta seleccionada. 
+
+
+
+En la parte inferior encontramos tres botones:
+
+![image](https://user-images.githubusercontent.com/72313586/209565317-515ed411-1dfd-44a0-8104-010ee8d53753.png)
+
+Estos se activarán o desactivarán en los siguientes casos: 
+
+* Botón guardar 
+
+![image](https://user-images.githubusercontent.com/72313586/209565376-7d39bb10-a7ca-40ac-be36-706b2843bcb4.png)
+
+Sólo se activará cuando hagamos click en el botón añadir o en el botón editar. 
+
+Al hacer click sobre el botón añadir, pueden pasar dos eventos: 
+
+1) Que todos los campos esten rellenados de forma correcta --> en esta caso, al hacer click sobre el botón se guardará la nueva ruta. 
+
+2) Que alguno de los campos falte por rellenar o estén rellenados con el formato incorrecto --> al hacer click sobre el botón, se nos indicarán todos los errores. 
+
+![image](https://user-images.githubusercontent.com/72313586/209565639-76b956da-6572-4f5f-ad22-46000bb20bda.png)
+
+Si ponemos el ratón encima de cada uno de los errores podemos ver el mensaje de error: 
+
+![image](https://user-images.githubusercontent.com/72313586/209565750-02045ee1-f041-49d2-b23e-d2314fb986f7.png)
+
+![image](https://user-images.githubusercontent.com/72313586/209565787-eed51072-0ebf-4fc7-a759-61ef844d2a48.png)
+
+![image](https://user-images.githubusercontent.com/72313586/209565820-f3a78128-e7f3-4a53-9517-f231b5b2cead.png)
+
+![image](https://user-images.githubusercontent.com/72313586/209565844-5df002fc-e66d-4146-a5b2-9202f4cbd003.png)
+
+
+* Botón consultar guía 
+
+![image](https://user-images.githubusercontent.com/72313586/209565898-36bc6fee-6fa3-4681-a6ec-3323efa33d9f.png)
+
+Este botón sólo se activará cuando tengamos una ruta seleccionada o cuando pulsemos sobre añadir ruta.  
+
+Este botón tiene dos funcionalidades, dependiendo del contexto en el que estemos trabajando: 
+
+1) Tenemos una ruta seleccionada --> estamos observando los datos de una ruta seleccionada, y pulsamos sobre el botón, nos llevará hacia la pesataña de guías y nos mostrará el guía asociado a la ruta seleccionada. 
+
+2) Estamos añadiendo/editando una ruta --> como hemos podido observar, al hacer click sobre el botón de añadir o editar el contenido del botón ha cambiado: 
+
+![image](https://user-images.githubusercontent.com/72313586/209566064-e7434af3-091e-4e8b-9919-5c53009406db.png)
+
+En este caso, sirve para seleccionar el guía para la ruta. Si hacemos click sobre el botón nos llevará a la pestaña guias, y el guía que seleccionemos será el guía asociado a la ruta que estábamos añadiendo/editando. 
+
+* Botón consultar guía 
+
+![image](https://user-images.githubusercontent.com/72313586/209566233-e456d41c-80b0-48f8-b687-951999f1d41a.png)
+
+Este botón sólo se activará cuando tengamos una ruta seleccionada o cuando pulsemos sobre añadir ruta.  
+
+Este botón tiene dos funcionalidades, dependiendo del contexto en el que estemos trabajando: 
+
+1) Tenemos una ruta seleccionada --> estamos observando los datos de una ruta seleccionada, y pulsamos sobre el botón, nos llevará hacia la pesataña de PDIs y nos mostrará los PDIs asociados a la ruta seleccionada. 
+
+2) Estamos añadiendo/editando una ruta --> como hemos podido observar, al hacer click sobre el botón de añadir o editar el contenido del botón ha cambiado: 
+
+![image](https://user-images.githubusercontent.com/72313586/209566345-88583d6e-6550-484d-9396-a3ac63d51f6f.png)
+
+En este caso, sirve para añadir un punto de interés a la ruta. Si hacemos click sobre el botón nos llevará a la pestaña PDIs, y podremos añadir los datos necesarios para este.  
 
 
 
 
 
-
-
+`*El resto de pestañas son muy similares, por simplicidad no se entrará en más detalle.* `
 
 
 
